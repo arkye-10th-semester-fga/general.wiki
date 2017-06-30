@@ -24,3 +24,7 @@
 1. [VARSITY - So Sad, So Sad](https://www.youtube.com/watch?v=WpWvlnMqLXc)
 1. [Wet - Don't Wanna Be Your Girl](https://www.youtube.com/watch?v=3lNuttRinIA)
 
+# Playlist Artur
+
+1. Phill Veras - Sorriso
+1. Scalene - Entrelaços
